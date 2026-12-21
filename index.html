@@ -1,219 +1,1002 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#ffffff" />
-    <meta name="description" content="LaPTone project page for semantic photographic tone transfer." />
-    <meta name="robots" content="noindex, nofollow" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="LaPTone | Semantic Photographic Tone Transfer" />
-    <meta property="og:description" content="LaPTone: Think in Latent, Paint in Pixels for Decoupled Tone Transfer." />
-    <meta property="og:image" content="assets/cases/stylized2.webp" />
-    <title>LaPTone | Semantic Photographic Tone Transfer</title>
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="preload" href="assets/fonts/manrope-regular.ttf" as="font" type="font/ttf" crossorigin />
-    <link rel="preload" href="assets/fonts/manrope-semibold.ttf" as="font" type="font/ttf" crossorigin />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
-
-    <header class="topbar" data-role="nav" data-height-px="64" data-single-line="true">
-      <a class="topbar-brand" href="#top"><img src="assets/favicon.svg" alt="" aria-hidden="true" />LaPTone</a>
-      <nav aria-label="Project sections">
-        <a href="#abstract">Abstract</a>
-        <a href="#data">Dataset</a>
-        <a href="#method">Method</a>
-        <a href="#results">Results</a>
-      </nav>
-    </header>
-
-    <main id="main-content">
-      <section class="publication-hero" id="top" data-layout="hero">
-        <div class="publication-shell">
-          <p class="research-area">Reference-Guided Photographic Tone Transfer</p>
-          <h1><span>LaP</span>Tone</h1>
-          <p class="publication-title" data-role="hero-subtext">LaPTone: Think in Latent, Paint in Pixels for Decoupled Tone Transfer</p>
-          <p class="publication-authors">
-            <span>Xue Wu<sup>1</sup></span>,
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#ffffff" name="theme-color"/>
+<meta content="LaPTone project page for semantic photographic tone transfer." name="description"/>
+<meta content="noindex, nofollow" name="robots"/>
+<meta content="website" property="og:type"/>
+<meta content="LaPTone | Semantic Photographic Tone Transfer" property="og:title"/>
+<meta content="LaPTone: Think in Latent, Paint in Pixels for Decoupled Tone Transfer." property="og:description"/>
+<meta content="assets/cases/stylized2.webp" property="og:image"/>
+<title>LaPTone | Semantic Photographic Tone Transfer</title>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link as="font" crossorigin="" href="assets/fonts/manrope-regular.ttf" rel="preload" type="font/ttf"/>
+<link as="font" crossorigin="" href="assets/fonts/manrope-semibold.ttf" rel="preload" type="font/ttf"/>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="script.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="topbar" data-height-px="64" data-role="nav" data-single-line="true">
+<a class="topbar-brand" href="#top"><img alt="" aria-hidden="true" src="assets/favicon.svg"/>LaPTone</a>
+<nav aria-label="Project sections">
+<a href="#abstract">Abstract</a>
+<a href="#data">Dataset</a>
+<a href="#method">Method</a>
+<a href="#results">Results</a>
+</nav>
+</header>
+<main id="main-content">
+<section class="publication-hero" data-layout="hero" id="top">
+<div class="publication-shell">
+<p class="research-area">Reference-Guided Photographic Tone Transfer</p>
+<h1><span>LaP</span>Tone</h1>
+<p class="publication-title" data-role="hero-subtext">LaPTone: Think in Latent, Paint in Pixels for Decoupled Tone Transfer</p>
+<p class="publication-authors">
+<span>Xue Wu<sup>1</sup></span>,
             <span>Xinlin Xie<sup>1</sup></span>,
             <span>Wei Deng<sup>1</sup></span>,
             <span>Daiguo Zhou<sup>1,*</sup></span>
-          </p>
-          <p class="author-notes"><sup>*</sup> Corresponding author.</p>
-          <p class="publication-affiliation"><sup>1</sup> MiLM Plus, Xiaomi Inc.</p>
-          <div class="publication-links" aria-label="Project resources">
-            <a class="paper-button paper-button-primary" href="https://arxiv.org/search/?query=LaPTone&amp;searchtype=all" target="_blank" rel="noreferrer">arXiv</a>
-            <span class="paper-button paper-button-secondary" aria-disabled="true">Code (Coming soon)</span>
-          </div>
-        </div>
-      </section>
+</p>
+<p class="author-notes"><sup>*</sup> Corresponding author.</p>
+<p class="publication-affiliation"><sup>1</sup> MiLM Plus, Xiaomi Inc.</p>
+<div aria-label="Project resources" class="publication-links">
+<a class="paper-button paper-button-primary" href="https://arxiv.org/search/?query=LaPTone&amp;searchtype=all" rel="noreferrer" target="_blank">arXiv</a>
+<span aria-disabled="true" class="paper-button paper-button-secondary">Code (Coming soon)</span>
+</div>
+</div>
+</section>
+<section aria-labelledby="showcase-title" class="teaser section-white showcase-carousel" data-layout="grid" data-showcase="">
+<div class="wide-shell">
+<div class="section-heading centered">
+<h2 id="showcase-title">Visual showcase</h2>
+</div>
+<section aria-label="Visual showcase cases" class="showcase-scene" data-showcase-panel="" id="showcase-pair">
+<article aria-labelledby="showcase-unpair-003-title" class="showcase-case" data-showcase-case="003" id="showcase-unpair-003">
+<h4 id="showcase-unpair-003-title">Case 003</h4>
+<div aria-label="Unpaired Case 003 animated content and tone transfer" class="showcase-stage">
+<a aria-label="Open unpair Case 003 Content original" class="showcase-stage-image showcase-content-layer" href="fig/showcase/unpair/003/content.jpg" rel="noreferrer" target="_blank">
+<img alt="Unpaired scene, Case 003: Content" decoding="async" height="800" loading="lazy" src="assets/showcase/unpair/003/content.webp" width="1200"/>
+<span>Content</span>
+</a>
+<a aria-label="Open unpair Case 003 LaPTone original" class="showcase-stage-image showcase-result-layer" href="fig/showcase/unpair/003/stylized.png" rel="noreferrer" target="_blank">
+<img alt="Unpaired scene, Case 003: LaPTone" decoding="async" height="800" loading="lazy" src="assets/showcase/unpair/003/stylized.webp" width="1200"/>
+<span>LaPTone</span>
+</a>
+<figure class="showcase-reference-cue">
+<a aria-label="Open unpair Case 003 Reference original" href="fig/showcase/unpair/003/style.jpg" rel="noreferrer" target="_blank">
+<img alt="Unpaired scene, Case 003: Reference" decoding="async" height="824" loading="lazy" src="assets/showcase/unpair/003/style.webp" width="1200"/>
+<figcaption>Reference</figcaption>
+</a>
+</figure>
+<span aria-hidden="true" class="showcase-reveal-divider"></span>
+</div>
+</article>
+<article aria-labelledby="showcase-pair-006-title" class="showcase-case" data-showcase-case="006" id="showcase-pair-006">
+<h4 id="showcase-pair-006-title">Case 006</h4>
+<div aria-label="Paired Case 006 animated content and tone transfer" class="showcase-stage">
+<a aria-label="Open pair Case 006 Content original" class="showcase-stage-image showcase-content-layer" href="fig/showcase/pair/006/content.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 006: Content" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/006/content.webp" width="800"/>
+<span>Content</span>
+</a>
+<a aria-label="Open pair Case 006 LaPTone original" class="showcase-stage-image showcase-result-layer" href="fig/showcase/pair/006/stylized.png" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 006: LaPTone" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/006/stylized.webp" width="800"/>
+<span>LaPTone</span>
+</a>
+<figure class="showcase-reference-cue">
+<a aria-label="Open pair Case 006 Reference original" href="fig/showcase/pair/006/style.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 006: Reference" decoding="async" height="810" loading="lazy" src="assets/showcase/pair/006/style.webp" width="1200"/>
+<figcaption>Reference</figcaption>
+</a>
+</figure>
+<span aria-hidden="true" class="showcase-reveal-divider"></span>
+</div>
+</article>
+<article aria-labelledby="showcase-pair-007-title" class="showcase-case" data-showcase-case="007" id="showcase-pair-007">
+<h4 id="showcase-pair-007-title">Case 007</h4>
+<div aria-label="Paired Case 007 animated content and tone transfer" class="showcase-stage">
+<a aria-label="Open pair Case 007 Content original" class="showcase-stage-image showcase-content-layer" href="fig/showcase/pair/007/content.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 007: Content" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/007/content.webp" width="960"/>
+<span>Content</span>
+</a>
+<a aria-label="Open pair Case 007 LaPTone original" class="showcase-stage-image showcase-result-layer" href="fig/showcase/pair/007/stylized.png" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 007: LaPTone" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/007/stylized.webp" width="960"/>
+<span>LaPTone</span>
+</a>
+<figure class="showcase-reference-cue">
+<a aria-label="Open pair Case 007 Reference original" href="fig/showcase/pair/007/style.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 007: Reference" decoding="async" height="800" loading="lazy" src="assets/showcase/pair/007/style.webp" width="1200"/>
+<figcaption>Reference</figcaption>
+</a>
+</figure>
+<span aria-hidden="true" class="showcase-reveal-divider"></span>
+</div>
+</article>
+<article aria-labelledby="showcase-pair-013-title" class="showcase-case" data-showcase-case="013" id="showcase-pair-013">
+<h4 id="showcase-pair-013-title">Case 013</h4>
+<div aria-label="Paired Case 013 animated content and tone transfer" class="showcase-stage">
+<a aria-label="Open pair Case 013 Content original" class="showcase-stage-image showcase-content-layer" href="fig/showcase/pair/013/content.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 013: Content" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/013/content.webp" width="800"/>
+<span>Content</span>
+</a>
+<a aria-label="Open pair Case 013 LaPTone original" class="showcase-stage-image showcase-result-layer" href="fig/showcase/pair/013/stylized.png" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 013: LaPTone" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/013/stylized.webp" width="800"/>
+<span>LaPTone</span>
+</a>
+<figure class="showcase-reference-cue">
+<a aria-label="Open pair Case 013 Reference original" href="fig/showcase/pair/013/style.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 013: Reference" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/013/style.webp" width="800"/>
+<figcaption>Reference</figcaption>
+</a>
+</figure>
+<span aria-hidden="true" class="showcase-reveal-divider"></span>
+</div>
+</article>
+<article aria-labelledby="showcase-pair-008-title" class="showcase-case" data-showcase-case="008" id="showcase-pair-008">
+<h4 id="showcase-pair-008-title">Case 008</h4>
+<div aria-label="Paired Case 008 animated content and tone transfer" class="showcase-stage">
+<a aria-label="Open pair Case 008 Content original" class="showcase-stage-image showcase-content-layer" href="fig/showcase/pair/008/content.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 008: Content" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/008/content.webp" width="806"/>
+<span>Content</span>
+</a>
+<a aria-label="Open pair Case 008 LaPTone original" class="showcase-stage-image showcase-result-layer" href="fig/showcase/pair/008/stylized.png" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 008: LaPTone" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/008/stylized.webp" width="806"/>
+<span>LaPTone</span>
+</a>
+<figure class="showcase-reference-cue">
+<a aria-label="Open pair Case 008 Reference original" href="fig/showcase/pair/008/style.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 008: Reference" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/008/style.webp" width="800"/>
+<figcaption>Reference</figcaption>
+</a>
+</figure>
+<span aria-hidden="true" class="showcase-reveal-divider"></span>
+</div>
+</article>
+<article aria-labelledby="showcase-pair-009-title" class="showcase-case" data-showcase-case="009" id="showcase-pair-009">
+<h4 id="showcase-pair-009-title">Case 009</h4>
+<div aria-label="Paired Case 009 animated content and tone transfer" class="showcase-stage">
+<a aria-label="Open pair Case 009 Content original" class="showcase-stage-image showcase-content-layer" href="fig/showcase/pair/009/content.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 009: Content" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/009/content.webp" width="829"/>
+<span>Content</span>
+</a>
+<a aria-label="Open pair Case 009 LaPTone original" class="showcase-stage-image showcase-result-layer" href="fig/showcase/pair/009/stylized.png" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 009: LaPTone" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/009/stylized.webp" width="829"/>
+<span>LaPTone</span>
+</a>
+<figure class="showcase-reference-cue">
+<a aria-label="Open pair Case 009 Reference original" href="fig/showcase/pair/009/style.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 009: Reference" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/009/style.webp" width="800"/>
+<figcaption>Reference</figcaption>
+</a>
+</figure>
+<span aria-hidden="true" class="showcase-reveal-divider"></span>
+</div>
+</article>
+<article aria-labelledby="showcase-pair-010-title" class="showcase-case" data-showcase-case="010" id="showcase-pair-010">
+<h4 id="showcase-pair-010-title">Case 010</h4>
+<div aria-label="Paired Case 010 animated content and tone transfer" class="showcase-stage">
+<a aria-label="Open pair Case 010 Content original" class="showcase-stage-image showcase-content-layer" href="fig/showcase/pair/010/content.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 010: Content" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/010/content.webp" width="800"/>
+<span>Content</span>
+</a>
+<a aria-label="Open pair Case 010 LaPTone original" class="showcase-stage-image showcase-result-layer" href="fig/showcase/pair/010/stylized.png" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 010: LaPTone" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/010/stylized.webp" width="800"/>
+<span>LaPTone</span>
+</a>
+<figure class="showcase-reference-cue">
+<a aria-label="Open pair Case 010 Reference original" href="fig/showcase/pair/010/style.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 010: Reference" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/010/style.webp" width="800"/>
+<figcaption>Reference</figcaption>
+</a>
+</figure>
+<span aria-hidden="true" class="showcase-reveal-divider"></span>
+</div>
+</article>
+<article aria-labelledby="showcase-pair-005-title" class="showcase-case" data-showcase-case="005" id="showcase-pair-005">
+<h4 id="showcase-pair-005-title">Case 005</h4>
+<div aria-label="Paired Case 005 animated content and tone transfer" class="showcase-stage">
+<a aria-label="Open pair Case 005 Content original" class="showcase-stage-image showcase-content-layer" href="fig/showcase/pair/005/content.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 005: Content" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/005/content.webp" width="800"/>
+<span>Content</span>
+</a>
+<a aria-label="Open pair Case 005 LaPTone original" class="showcase-stage-image showcase-result-layer" href="fig/showcase/pair/005/stylized.png" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 005: LaPTone" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/005/stylized.webp" width="800"/>
+<span>LaPTone</span>
+</a>
+<figure class="showcase-reference-cue">
+<a aria-label="Open pair Case 005 Reference original" href="fig/showcase/pair/005/style.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 005: Reference" decoding="async" height="900" loading="lazy" src="assets/showcase/pair/005/style.webp" width="1200"/>
+<figcaption>Reference</figcaption>
+</a>
+</figure>
+<span aria-hidden="true" class="showcase-reveal-divider"></span>
+</div>
+</article>
 
-      <section class="teaser section-white" data-layout="grid" aria-label="LaPTone visual showcase">
-        <div class="wide-shell">
-          <div class="teaser-copy section-heading centered">
-            <h2>Visual showcase</h2>
-            <p>Drag each divider to compare the original content with the LaPTone output. The small inset shows the reference that guides the transferred tone.</p>
-          </div>
+<article aria-labelledby="showcase-pair-002-title" class="showcase-case" data-showcase-case="002" id="showcase-pair-002">
+<h4 id="showcase-pair-002-title">Case 002</h4>
+<div aria-label="Paired Case 002 animated content and tone transfer" class="showcase-stage">
+<a aria-label="Open pair Case 002 Content original" class="showcase-stage-image showcase-content-layer" href="fig/showcase/pair/002/content.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 002: Content" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/002/content.webp" width="800"/>
+<span>Content</span>
+</a>
+<a aria-label="Open pair Case 002 LaPTone original" class="showcase-stage-image showcase-result-layer" href="fig/showcase/pair/002/stylized.png" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 002: LaPTone" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/002/stylized.webp" width="800"/>
+<span>LaPTone</span>
+</a>
+<figure class="showcase-reference-cue">
+<a aria-label="Open pair Case 002 Reference original" href="fig/showcase/pair/002/style.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 002: Reference" decoding="async" height="800" loading="lazy" src="assets/showcase/pair/002/style.webp" width="1200"/>
+<figcaption>Reference</figcaption>
+</a>
+</figure>
+<span aria-hidden="true" class="showcase-reveal-divider"></span>
+</div>
+</article>
+<article aria-labelledby="showcase-pair-003-title" class="showcase-case" data-showcase-case="003" id="showcase-pair-003">
+<h4 id="showcase-pair-003-title">Case 003</h4>
+<div aria-label="Paired Case 003 animated content and tone transfer" class="showcase-stage">
+<a aria-label="Open pair Case 003 Content original" class="showcase-stage-image showcase-content-layer" href="fig/showcase/pair/003/content.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 003: Content" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/003/content.webp" width="960"/>
+<span>Content</span>
+</a>
+<a aria-label="Open pair Case 003 LaPTone original" class="showcase-stage-image showcase-result-layer" href="fig/showcase/pair/003/stylized.png" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 003: LaPTone" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/003/stylized.webp" width="960"/>
+<span>LaPTone</span>
+</a>
+<figure class="showcase-reference-cue">
+<a aria-label="Open pair Case 003 Reference original" href="fig/showcase/pair/003/style.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 003: Reference" decoding="async" height="865" loading="lazy" src="assets/showcase/pair/003/style.webp" width="1200"/>
+<figcaption>Reference</figcaption>
+</a>
+</figure>
+<span aria-hidden="true" class="showcase-reveal-divider"></span>
+</div>
+</article>
+<article aria-labelledby="showcase-pair-004-title" class="showcase-case" data-showcase-case="004" id="showcase-pair-004">
+<h4 id="showcase-pair-004-title">Case 004</h4>
+<div aria-label="Paired Case 004 animated content and tone transfer" class="showcase-stage">
+<a aria-label="Open pair Case 004 Content original" class="showcase-stage-image showcase-content-layer" href="fig/showcase/pair/004/content.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 004: Content" decoding="async" height="797" loading="lazy" src="assets/showcase/pair/004/content.webp" width="1200"/>
+<span>Content</span>
+</a>
+<a aria-label="Open pair Case 004 LaPTone original" class="showcase-stage-image showcase-result-layer" href="fig/showcase/pair/004/stylized.png" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 004: LaPTone" decoding="async" height="797" loading="lazy" src="assets/showcase/pair/004/stylized.webp" width="1200"/>
+<span>LaPTone</span>
+</a>
+<figure class="showcase-reference-cue">
+<a aria-label="Open pair Case 004 Reference original" href="fig/showcase/pair/004/style.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 004: Reference" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/004/style.webp" width="960"/>
+<figcaption>Reference</figcaption>
+</a>
+</figure>
+<span aria-hidden="true" class="showcase-reveal-divider"></span>
+</div>
+</article>
+<article aria-labelledby="showcase-pair-011-title" class="showcase-case" data-showcase-case="011" id="showcase-pair-011">
+<h4 id="showcase-pair-011-title">Case 011</h4>
+<div aria-label="Paired Case 011 animated content and tone transfer" class="showcase-stage">
+<a aria-label="Open pair Case 011 Content original" class="showcase-stage-image showcase-content-layer" href="fig/showcase/pair/011/content.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 011: Content" decoding="async" height="801" loading="lazy" src="assets/showcase/pair/011/content.webp" width="1200"/>
+<span>Content</span>
+</a>
+<a aria-label="Open pair Case 011 LaPTone original" class="showcase-stage-image showcase-result-layer" href="fig/showcase/pair/011/stylized.png" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 011: LaPTone" decoding="async" height="801" loading="lazy" src="assets/showcase/pair/011/stylized.webp" width="1200"/>
+<span>LaPTone</span>
+</a>
+<figure class="showcase-reference-cue">
+<a aria-label="Open pair Case 011 Reference original" href="fig/showcase/pair/011/style.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 011: Reference" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/011/style.webp" width="900"/>
+<figcaption>Reference</figcaption>
+</a>
+</figure>
+<span aria-hidden="true" class="showcase-reveal-divider"></span>
+</div>
+</article>
+<article aria-labelledby="showcase-pair-012-title" class="showcase-case" data-showcase-case="012" id="showcase-pair-012">
+<h4 id="showcase-pair-012-title">Case 012</h4>
+<div aria-label="Paired Case 012 animated content and tone transfer" class="showcase-stage">
+<a aria-label="Open pair Case 012 Content original" class="showcase-stage-image showcase-content-layer" href="fig/showcase/pair/012/content.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 012: Content" decoding="async" height="801" loading="lazy" src="assets/showcase/pair/012/content.webp" width="1200"/>
+<span>Content</span>
+</a>
+<a aria-label="Open pair Case 012 LaPTone original" class="showcase-stage-image showcase-result-layer" href="fig/showcase/pair/012/stylized.png" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 012: LaPTone" decoding="async" height="801" loading="lazy" src="assets/showcase/pair/012/stylized.webp" width="1200"/>
+<span>LaPTone</span>
+</a>
+<figure class="showcase-reference-cue">
+<a aria-label="Open pair Case 012 Reference original" href="fig/showcase/pair/012/style.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 012: Reference" decoding="async" height="797" loading="lazy" src="assets/showcase/pair/012/style.webp" width="1200"/>
+<figcaption>Reference</figcaption>
+</a>
+</figure>
+<span aria-hidden="true" class="showcase-reveal-divider"></span>
+</div>
+</article>
 
-          <div class="showcase-grid">
-            <figure class="showcase-tile showcase-wide">
-              <div class="showcase-stack" data-compare style="--split:50%;--frame-ratio:1400/1002">
-                <img class="showcase-content" src="assets/cases/content2.webp" alt="Mountain lake content image" />
-                <img class="showcase-result" src="assets/cases/stylized2.webp" alt="LaPTone mountain lake result" />
-                <img class="showcase-reference" src="assets/cases/style2.webp" alt="Mountain lake style reference" />
-                <span class="reference-label">Reference</span>
-                <span class="compare-tag compare-tag-left">Content</span><span class="compare-tag compare-tag-right">Stylized</span>
-                <span class="compare-divider" aria-hidden="true"><i></i></span>
-                <input class="compare-range" type="range" min="0" max="100" value="50" aria-label="Compare mountain lake content and stylized result" />
-              </div>
-              <figcaption><span>Content</span><strong>LaPTone</strong></figcaption>
-            </figure>
-            <figure class="showcase-tile showcase-wide">
-              <div class="showcase-stack" data-compare style="--split:50%;--frame-ratio:1400/934">
-                <img class="showcase-content" src="assets/cases/content7.webp" alt="Noodle dish content image" />
-                <img class="showcase-result" src="assets/cases/stylized7.webp" alt="LaPTone noodle dish result" />
-                <img class="showcase-reference" src="assets/cases/style7.webp" alt="Food style reference" />
-                <span class="reference-label">Reference</span>
-                <span class="compare-tag compare-tag-left">Content</span><span class="compare-tag compare-tag-right">Stylized</span>
-                <span class="compare-divider" aria-hidden="true"><i></i></span>
-                <input class="compare-range" type="range" min="0" max="100" value="50" aria-label="Compare food content and stylized result" />
-              </div>
-              <figcaption><span>Content</span><strong>LaPTone</strong></figcaption>
-            </figure>
-            <figure class="showcase-tile">
-              <div class="showcase-stack" data-compare style="--split:50%;--frame-ratio:941/1400">
-                <img class="showcase-content" src="assets/cases/content1.webp" alt="Urban building content image" />
-                <img class="showcase-result" src="assets/cases/stylized1.webp" alt="LaPTone urban building result" />
-                <img class="showcase-reference" src="assets/cases/style1.webp" alt="Rainy urban style reference" />
-                <span class="reference-label">Reference</span>
-                <span class="compare-tag compare-tag-left">Content</span><span class="compare-tag compare-tag-right">Stylized</span>
-                <span class="compare-divider" aria-hidden="true"><i></i></span>
-                <input class="compare-range" type="range" min="0" max="100" value="50" aria-label="Compare urban content and stylized result" />
-              </div>
-              <figcaption><span>Content</span><strong>LaPTone</strong></figcaption>
-            </figure>
-            <figure class="showcase-tile">
-              <div class="showcase-stack" data-compare style="--split:50%;--frame-ratio:920/1383">
-                <img class="showcase-content" src="assets/cases/content3.webp" alt="Coastal content image" />
-                <img class="showcase-result" src="assets/cases/stylized3.webp" alt="LaPTone coastal result" />
-                <img class="showcase-reference" src="assets/cases/style3.webp" alt="Outdoor portrait style reference" />
-                <span class="reference-label">Reference</span>
-                <span class="compare-tag compare-tag-left">Content</span><span class="compare-tag compare-tag-right">Stylized</span>
-                <span class="compare-divider" aria-hidden="true"><i></i></span>
-                <input class="compare-range" type="range" min="0" max="100" value="50" aria-label="Compare coastal content and stylized result" />
-              </div>
-              <figcaption><span>Content</span><strong>LaPTone</strong></figcaption>
-            </figure>
-            <figure class="showcase-tile">
-              <div class="showcase-stack" data-compare style="--split:50%;--frame-ratio:933/1400">
-                <img class="showcase-content" src="assets/cases/content4.webp" alt="Red rose content image" />
-                <img class="showcase-result" src="assets/cases/stylized4.webp" alt="LaPTone pink rose result" />
-                <img class="showcase-reference" src="assets/cases/style4.webp" alt="Pink flower style reference" />
-                <span class="reference-label">Reference</span>
-                <span class="compare-tag compare-tag-left">Content</span><span class="compare-tag compare-tag-right">Stylized</span>
-                <span class="compare-divider" aria-hidden="true"><i></i></span>
-                <input class="compare-range" type="range" min="0" max="100" value="50" aria-label="Compare flower content and stylized result" />
-              </div>
-              <figcaption><span>Content</span><strong>LaPTone</strong></figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
+</section>
+<section aria-label="Visual showcase cases" class="showcase-scene" data-showcase-panel="" id="showcase-unpair">
+<article aria-labelledby="showcase-unpair-001-title" class="showcase-case" data-showcase-case="001" id="showcase-unpair-001">
+<h4 id="showcase-unpair-001-title">Case 001</h4>
+<div aria-label="Unpaired Case 001 animated content and tone transfer" class="showcase-stage">
+<a aria-label="Open unpair Case 001 Content original" class="showcase-stage-image showcase-content-layer" href="fig/showcase/unpair/001/content.jpg" rel="noreferrer" target="_blank">
+<img alt="Unpaired scene, Case 001: Content" decoding="async" height="800" loading="lazy" src="assets/showcase/unpair/001/content.webp" width="1200"/>
+<span>Content</span>
+</a>
+<a aria-label="Open unpair Case 001 LaPTone original" class="showcase-stage-image showcase-result-layer" href="fig/showcase/unpair/001/stylized.png" rel="noreferrer" target="_blank">
+<img alt="Unpaired scene, Case 001: LaPTone" decoding="async" height="800" loading="lazy" src="assets/showcase/unpair/001/stylized.webp" width="1200"/>
+<span>LaPTone</span>
+</a>
+<figure class="showcase-reference-cue">
+<a aria-label="Open unpair Case 001 Reference original" href="fig/showcase/unpair/001/style.jpg" rel="noreferrer" target="_blank">
+<img alt="Unpaired scene, Case 001: Reference" decoding="async" height="1200" loading="lazy" src="assets/showcase/unpair/001/style.webp" width="800"/>
+<figcaption>Reference</figcaption>
+</a>
+</figure>
+<span aria-hidden="true" class="showcase-reveal-divider"></span>
+</div>
+</article>
+<article aria-labelledby="showcase-unpair-002-title" class="showcase-case" data-showcase-case="002" id="showcase-unpair-002">
+<h4 id="showcase-unpair-002-title">Case 002</h4>
+<div aria-label="Unpaired Case 002 animated content and tone transfer" class="showcase-stage">
+<a aria-label="Open unpair Case 002 Content original" class="showcase-stage-image showcase-content-layer" href="fig/showcase/unpair/002/content.jpg" rel="noreferrer" target="_blank">
+<img alt="Unpaired scene, Case 002: Content" decoding="async" height="800" loading="lazy" src="assets/showcase/unpair/002/content.webp" width="1200"/>
+<span>Content</span>
+</a>
+<a aria-label="Open unpair Case 002 LaPTone original" class="showcase-stage-image showcase-result-layer" href="fig/showcase/unpair/002/stylized.png" rel="noreferrer" target="_blank">
+<img alt="Unpaired scene, Case 002: LaPTone" decoding="async" height="800" loading="lazy" src="assets/showcase/unpair/002/stylized.webp" width="1200"/>
+<span>LaPTone</span>
+</a>
+<figure class="showcase-reference-cue">
+<a aria-label="Open unpair Case 002 Reference original" href="fig/showcase/unpair/002/style.jpg" rel="noreferrer" target="_blank">
+<img alt="Unpaired scene, Case 002: Reference" decoding="async" height="1200" loading="lazy" src="assets/showcase/unpair/002/style.webp" width="800"/>
+<figcaption>Reference</figcaption>
+</a>
+</figure>
+<span aria-hidden="true" class="showcase-reveal-divider"></span>
+</div>
+</article>
+<article aria-labelledby="showcase-pair-001-title" class="showcase-case" data-showcase-case="001" id="showcase-pair-001">
+<h4 id="showcase-pair-001-title">Case 001</h4>
+<div aria-label="Paired Case 001 animated content and tone transfer" class="showcase-stage">
+<a aria-label="Open pair Case 001 Content original" class="showcase-stage-image showcase-content-layer" href="fig/showcase/pair/001/content.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 001: Content" decoding="async" height="800" loading="lazy" src="assets/showcase/pair/001/content.webp" width="1200"/>
+<span>Content</span>
+</a>
+<a aria-label="Open pair Case 001 LaPTone original" class="showcase-stage-image showcase-result-layer" href="fig/showcase/pair/001/stylized.png" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 001: LaPTone" decoding="async" height="800" loading="lazy" src="assets/showcase/pair/001/stylized.webp" width="1200"/>
+<span>LaPTone</span>
+</a>
+<figure class="showcase-reference-cue">
+<a aria-label="Open pair Case 001 Reference original" href="fig/showcase/pair/001/style.jpg" rel="noreferrer" target="_blank">
+<img alt="Paired scene, Case 001: Reference" decoding="async" height="1200" loading="lazy" src="assets/showcase/pair/001/style.webp" width="772"/>
+<figcaption>Reference</figcaption>
+</a>
+</figure>
+<span aria-hidden="true" class="showcase-reveal-divider"></span>
+</div>
+</article>
 
-      <section class="abstract-section section-tint" id="abstract" data-layout="full">
-        <div class="paper-shell centered-copy">
-          <h2>Abstract</h2>
-          <p>Photorealistic tone transfer aims to transfer the tonal and color characteristics of a reference image to a content image while preserving its structure and texture. 
+<!-- <article aria-labelledby="showcase-unpair-004-title" class="showcase-case" data-showcase-case="004" id="showcase-unpair-004">
+<h4 id="showcase-unpair-004-title">Case 004</h4>
+<div aria-label="Unpaired Case 004 animated content and tone transfer" class="showcase-stage">
+<a aria-label="Open unpair Case 004 Content original" class="showcase-stage-image showcase-content-layer" href="fig/showcase/unpair/004/content.jpg" rel="noreferrer" target="_blank">
+<img alt="Unpaired scene, Case 004: Content" decoding="async" height="1200" loading="lazy" src="assets/showcase/unpair/004/content.webp" width="800"/>
+<span>Content</span>
+</a>
+<a aria-label="Open unpair Case 004 LaPTone original" class="showcase-stage-image showcase-result-layer" href="fig/showcase/unpair/004/stylized.png" rel="noreferrer" target="_blank">
+<img alt="Unpaired scene, Case 004: LaPTone" decoding="async" height="1200" loading="lazy" src="assets/showcase/unpair/004/stylized.webp" width="800"/>
+<span>LaPTone</span>
+</a>
+<figure class="showcase-reference-cue">
+<a aria-label="Open unpair Case 004 Reference original" href="fig/showcase/unpair/004/style.jpg" rel="noreferrer" target="_blank">
+<img alt="Unpaired scene, Case 004: Reference" decoding="async" height="1200" loading="lazy" src="assets/showcase/unpair/004/style.webp" width="800"/>
+<figcaption>Reference</figcaption>
+</a>
+</figure>
+<span aria-hidden="true" class="showcase-reveal-divider"></span>
+</div>
+</article> -->
+</section>
+</div>
+</section>
+<section class="abstract-section section-tint" data-layout="full" id="abstract">
+<div class="paper-shell centered-copy">
+<h2>Abstract</h2>
+<p>Photorealistic tone transfer aims to transfer the tonal and color characteristics of a reference image to a content image while preserving its structure and texture. 
 Existing methods struggle to balance semantic-aware color grading, inference efficiency, and content fidelity. We observe that tone transfer admits a decomposition into a resolution-independent semantic decision stage, which determines where and how to adjust colors, and a semantic-agnostic pixel mapping stage, which performs precise per-pixel coloring.
 Building on this insight, we propose LaPTone, a decoupled framework following the principle ''Think in Latent, Paint in Pixels''. In a low-resolution latent space, a semantic tone-distribution modeling module predicts tone residuals in one step using a generative semantic prior and assigns region-aware grading strategies. A tone decoder maps these residuals to parameters to enable high-fidelity pixel-domain tone transfer. 
 Experiments demonstrate that LaPTone achieves an improved content–style balance over state-of-the-art methods while maintaining efficient inference.</p>
-        </div>
-      </section>
+</div>
+</section>
+<section aria-label="Main contributions" class="contributions section-white" data-layout="grid">
+<div class="paper-shell">
+<div class="section-heading centered"><h2>Main Contributions</h2></div>
+<div class="contribution-grid" data-cells="3" data-items="3" data-role="bento">
+<article><span>01</span><h3>Decoupled Tone Transfer</h3><p>We present a decoupled tone transfer framework that separates semantic grading decisions from pixel-level mapping. This separation supports semantic-aware grading while preserving the structure of the content image.</p></article>
+<article><span>02</span><h3>One-Step Residual Tone Prediction</h3><p>We predict tone residuals in latent space to make region-aware grading decisions. Predicting the residual on top of the content latent further reduces uncertainty in generative paradigms.</p></article>
+<article><span>03</span><h3>Local Affine Tone Decoding</h3><p>We decode the tone residual distribution into local affine transform parameters. Guided by the full-resolution content image, these transforms enable high-fidelity, low-latency transfer at arbitrary resolutions.</p></article>
+</div>
+</div>
+</section>
+<section class="paper-section section-tint" data-layout="stack" id="data">
+<div class="paper-shell">
+<div class="section-heading">
+<h2>Dataset Construction</h2>
+<p><strong>Data collection and preprocessing.</strong> We gather images from PPR10K, MIT–Adobe FiveK, and six-category Unsplash data, use CLIP similarity to form paired and unpaired candidates, and build a deduplicated library of 4,000 professional LUTs. <br/><strong>Triplet construction.</strong> Semantic masks guide LUT assignment for paired samples, while reference-guided generation and color-map reapplication produce structure-preserving triplets for unpaired samples. <br/><strong>Data filtering.</strong> Candidate triplets are screened by content consistency, style consistency, semantic color similarity, and aesthetic quality. </p>
+</div>
+<figure class="paper-figure">
+<a aria-label="Open the full-resolution dataset pipeline PDF" href="fig/dataset_pipeline.pdf" rel="noreferrer" target="_blank">
+<img alt="LaPTone data collection, triplet construction, and four-dimensional filtering pipeline" loading="lazy" src="assets/diagrams/dataset-pipeline.png"/>
+</a>
+<figcaption>(1) Data collection and preprocessing: images from PPR10K, MIT–Adobe FiveK, and Unsplash are grouped into paired and unpaired candidates with CLIP features, together with a 4,000-entry LUT library. (2) Triplet construction: semantic masks guide LUT-based transfer for paired samples, while generative models and color-map reapplication produce structure-preserving targets for unpaired samples. (3) Data filtering: candidates are screened by aesthetic quality, content consistency, style consistency, and semantic color similarity.</figcaption>
+</figure>
+</div>
+</section>
+<section class="paper-section section-white" data-layout="stack" id="method">
+<div class="paper-shell">
+<div class="section-heading">
+<h2>LaPTone Framework</h2>
+<p>LaPTone separates the problem into semantic tone distribution modeling and local tone decoding. The first stage estimates the latent change guided by the style image. The second stage converts that change into a bilateral representation that can be applied without replacing the content geometry.</p>
+</div>
+<figure class="paper-figure framework-figure">
+<a aria-label="Open the full-resolution LaPTone framework PDF" href="fig/framework.pdf" rel="noreferrer" target="_blank">
+<img alt="LaPTone architecture with semantic tone distribution modeling and bilateral grid tone decoding" loading="lazy" src="assets/diagrams/framework.png"/>
+</a>
+<figcaption>Frozen components are marked with snowflakes and trainable components with flames. Solid arrows indicate inference, while dashed arrows indicate training paths.</figcaption>
+</figure>
+<div class="method-summary">
+<article><span>Stage I</span><h3>Semantic Tone Distribution Modeling</h3><p>Downsampled style and content images are encoded by a frozen VAE. Trainable LoRA adapters inside a frozen MMDiT learn the latent tone residuals ΔZ.</p></article>
+<article><span>Stage II</span><h3>Tone Decoding</h3><p>The grid decoder maps ΔZ to a bilateral grid. Guided slicing and application combine that grid with the content image to generate the stylized result.</p></article>
+</div>
+</div>
+</section>
+<section class="results-section section-tint" data-layout="stack" id="results">
+<div class="wide-shell">
+<div class="section-heading centered">
+<h2>Experimental Results</h2>
+<p>Quantitative comparison on the PST50 and TST2K benchmarks across content similarity, style similarity, content–style balance, color difference, aesthetic quality, runtime, and average rank.</p>
+</div>
+<figure class="paper-figure quantitative-figure">
+<img alt="Quantitative comparison table on PST50 and TST2K benchmarks. LaPTone obtains the best average rank on both datasets." height="631" loading="lazy" src="fig/Quantitative_Comparison.png" width="1198"/>
+</figure>
+<section aria-labelledby="comparison-title" class="qualitative-comparison" data-method-comparison="">
+<div class="section-heading centered">
+<h3 id="comparison-title">Visual Comparison with Other Methods</h3>
+</div>
+<div aria-label="Select comparison case" class="comparison-case-controls" hidden="" role="group">
+<button aria-controls="comparison-case-001" aria-pressed="false" class="comparison-case-button" data-comparison-case="001" type="button">Case 001</button>
+<button aria-controls="comparison-case-002" aria-pressed="false" class="comparison-case-button" data-comparison-case="002" type="button">Case 002</button>
+<button aria-controls="comparison-case-003" aria-pressed="false" class="comparison-case-button" data-comparison-case="003" type="button">Case 003</button>
+<button aria-controls="comparison-case-004" aria-pressed="false" class="comparison-case-button" data-comparison-case="004" type="button">Case 004</button>
+<button aria-controls="comparison-case-005" aria-pressed="false" class="comparison-case-button" data-comparison-case="005" type="button">Case 005</button>
+<button aria-controls="comparison-case-006" aria-pressed="false" class="comparison-case-button" data-comparison-case="006" type="button">Case 006</button>
+<button aria-controls="comparison-case-007" aria-pressed="false" class="comparison-case-button" data-comparison-case="007" type="button">Case 007</button>
+</div>
+<article aria-labelledby="comparison-label-001" class="comparison-case" id="comparison-case-001" style="--comparison-ratio:880/587">
+<h4 id="comparison-label-001">Case 001</h4>
+<div class="comparison-grid">
 
-      <section class="contributions section-white" data-layout="grid" aria-label="Main contributions">
-        <div class="paper-shell">
-          <div class="section-heading centered"><h2>Main Contributions</h2></div>
-          <div class="contribution-grid" data-role="bento" data-items="3" data-cells="3">
-            <article><span>01</span><h3>Decoupled Tone Transfer</h3><p>We present a decoupled tone transfer framework that separates semantic grading decisions from pixel-level mapping. This separation supports semantic-aware grading while preserving the structure of the content image.</p></article>
-            <article><span>02</span><h3>One-Step Residual Tone Prediction</h3><p>We predict tone residuals in latent space to make region-aware grading decisions. Predicting the residual on top of the content latent further reduces uncertainty in generative paradigms.</p></article>
-            <article><span>03</span><h3>Local Affine Tone Decoding</h3><p>We decode the tone residual distribution into local affine transform parameters. Guided by the full-resolution content image, these transforms enable high-fidelity, low-latency transfer at arbitrary resolutions.</p></article>
-          </div>
-        </div>
-      </section>
 
-      <section class="paper-section section-tint" id="data" data-layout="stack">
-        <div class="paper-shell">
-          <div class="section-heading">
-            <h2>Dataset Construction</h2>
-            <p><strong>Data collection and preprocessing.</strong> We gather images from PPR10K, MIT–Adobe FiveK, and six-category Unsplash data, use CLIP similarity to form paired and unpaired candidates, and build a deduplicated library of 4,000 professional LUTs. <br><strong>Triplet construction.</strong> Semantic masks guide LUT assignment for paired samples, while reference-guided generation and color-map reapplication produce structure-preserving triplets for unpaired samples. <br><strong>Data filtering.</strong> Candidate triplets are screened by content consistency, style consistency, semantic color similarity, and aesthetic quality. </p>
-          </div>
-          <figure class="paper-figure">
-            <a href="fig/dataset_pipeline.pdf" target="_blank" rel="noreferrer" aria-label="Open the full-resolution dataset pipeline PDF">
-              <img src="assets/diagrams/dataset-pipeline.png" alt="LaPTone data collection, triplet construction, and four-dimensional filtering pipeline" loading="lazy" />
-            </a>
-            <figcaption>(1) Data collection and preprocessing: images from PPR10K, MIT–Adobe FiveK, and Unsplash are grouped into paired and unpaired candidates with CLIP features, together with a 4,000-entry LUT library. (2) Triplet construction: semantic masks guide LUT-based transfer for paired samples, while generative models and color-map reapplication produce structure-preserving targets for unpaired samples. (3) Data filtering: candidates are screened by aesthetic quality, content consistency, style consistency, and semantic color similarity.</figcaption>
-          </figure>
-        </div>
-      </section>
 
-      <section class="paper-section section-white" id="method" data-layout="stack">
-        <div class="paper-shell">
-          <div class="section-heading">
-            <h2>LaPTone Framework</h2>
-            <p>LaPTone separates the problem into semantic tone distribution modeling and local tone decoding. The first stage estimates the latent change guided by the style image. The second stage converts that change into a bilateral representation that can be applied without replacing the content geometry.</p>
-          </div>
-          <figure class="paper-figure framework-figure">
-            <a href="fig/framework.pdf" target="_blank" rel="noreferrer" aria-label="Open the full-resolution LaPTone framework PDF">
-              <img src="assets/diagrams/framework.png" alt="LaPTone architecture with semantic tone distribution modeling and bilateral grid tone decoding" loading="lazy" />
-            </a>
-            <figcaption>Frozen components are marked with snowflakes and trainable components with flames. Solid arrows indicate inference, while dashed arrows indicate training paths.</figcaption>
-          </figure>
-          <div class="method-summary">
-            <article><span>Stage I</span><h3>Semantic Tone Distribution Modeling</h3><p>Downsampled style and content images are encoded by a frozen VAE. Trainable LoRA adapters inside a frozen MMDiT learn the latent tone residuals ΔZ.</p></article>
-            <article><span>Stage II</span><h3>Tone Decoding</h3><p>The grid decoder maps ΔZ to a bilateral grid. Guided slicing and application combine that grid with the content image to generate the stylized result.</p></article>
-          </div>
-        </div>
-      </section>
 
-      <section class="results-section section-tint" id="results" data-layout="stack">
-        <div class="wide-shell">
-          <div class="section-heading centered">
-            <h2>Experimental Results</h2>
-            <p>Quantitative comparison on the PST50 and TST2K benchmarks across content similarity, style similarity, content–style balance, color difference, aesthetic quality, runtime, and average rank.</p>
-          </div>
-          <figure class="paper-figure quantitative-figure">
-            <img src="fig/Quantitative_Comparison.png" alt="Quantitative comparison table on PST50 and TST2K benchmarks. LaPTone obtains the best average rank on both datasets." loading="lazy" width="1198" height="631" />
-          </figure>
-        </div>
-      </section>
 
-      <section class="citation-section section-white" id="citation" aria-labelledby="citation-title">
-        <div class="paper-shell">
-          <div class="section-heading centered citation-heading">
-            <h2 id="citation-title">Citation</h2>
-          </div>
-          <div class="citation-card">
-            <textarea id="bibtex-entry" class="bibtex-input" aria-label="BibTeX citation" readonly spellcheck="false">@misc{laptone,
+
+
+
+
+
+
+<div aria-label="Content and style reference" class="comparison-input-column"><figure class="comparison-tile comparison-tile-input">
+<a aria-label="Open case 001 Content original image" href="fig/compaire/001/content.png" rel="noreferrer" target="_blank">
+<img alt="Case 001: Content" decoding="async" height="320" loading="lazy" src="assets/comparisons/001/content.webp" width="480"/>
+</a>
+<figcaption>Content</figcaption>
+</figure><figure class="comparison-tile comparison-tile-input">
+<a aria-label="Open case 001 Reference original image" href="fig/compaire/001/style.png" rel="noreferrer" target="_blank">
+<img alt="Case 001: Reference" decoding="async" height="320" loading="lazy" src="assets/comparisons/001/style.webp" width="480"/>
+</a>
+<figcaption>Reference</figcaption>
+</figure></div><div aria-label="Tone transfer method results" class="comparison-methods-grid"><figure class="comparison-tile comparison-tile-ours">
+<a aria-label="Open case 001 LaPTone (Ours) original image" href="fig/compaire/001/LaPTone.png" rel="noreferrer" target="_blank">
+<img alt="Case 001: LaPTone (Ours)" decoding="async" height="320" loading="lazy" src="assets/comparisons/001/LaPTone.webp" width="480"/>
+</a>
+<figcaption>LaPTone (Ours)</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 001 CAP-VSTNet original image" href="fig/compaire/001/CAP-VSTNet.png" rel="noreferrer" target="_blank">
+<img alt="Case 001: CAP-VSTNet" decoding="async" height="320" loading="lazy" src="assets/comparisons/001/CAP-VSTNet.webp" width="480"/>
+</a>
+<figcaption>CAP-VSTNet</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 001 PETAL original image" href="fig/compaire/001/PETAL.png" rel="noreferrer" target="_blank">
+<img alt="Case 001: PETAL" decoding="async" height="320" loading="lazy" src="assets/comparisons/001/PETAL.webp" width="480"/>
+</a>
+<figcaption>PETAL</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 001 SALUT original image" href="fig/compaire/001/SALUT.png" rel="noreferrer" target="_blank">
+<img alt="Case 001: SALUT" decoding="async" height="320" loading="lazy" src="assets/comparisons/001/SALUT.webp" width="480"/>
+</a>
+<figcaption>SALUT</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 001 Neural-Preset original image" href="fig/compaire/001/Neural-Preset.png" rel="noreferrer" target="_blank">
+<img alt="Case 001: Neural-Preset" decoding="async" height="320" loading="lazy" src="assets/comparisons/001/Neural-Preset.webp" width="480"/>
+</a>
+<figcaption>Neural-Preset</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 001 AceTone original image" href="fig/compaire/001/AceTone.png" rel="noreferrer" target="_blank">
+<img alt="Case 001: AceTone" decoding="async" height="320" loading="lazy" src="assets/comparisons/001/AceTone.webp" width="480"/>
+</a>
+<figcaption>AceTone</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 001 ColorFM_L original image" href="fig/compaire/001/ColorFM_L.png" rel="noreferrer" target="_blank">
+<img alt="Case 001: ColorFM_L" decoding="async" height="320" loading="lazy" src="assets/comparisons/001/ColorFM_L.webp" width="480"/>
+</a>
+<figcaption>ColorFM_L</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 001 SAGE-Color original image" href="fig/compaire/001/sage_color.png" rel="noreferrer" target="_blank">
+<img alt="Case 001: SAGE-Color" decoding="async" height="320" loading="lazy" src="assets/comparisons/001/sage_color.webp" width="480"/>
+</a>
+<figcaption>SAGE-Color</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 001 ICTone original image" href="fig/compaire/001/ICTone.png" rel="noreferrer" target="_blank">
+<img alt="Case 001: ICTone" decoding="async" height="320" loading="lazy" src="assets/comparisons/001/ICTone.webp" width="480"/>
+</a>
+<figcaption>ICTone</figcaption>
+</figure></div></div>
+</article>
+<article aria-labelledby="comparison-label-002" class="comparison-case" id="comparison-case-002" style="--comparison-ratio:1920/1080">
+<h4 id="comparison-label-002">Case 002</h4>
+<div class="comparison-grid">
+
+
+
+
+
+
+
+
+
+
+
+<div aria-label="Content and style reference" class="comparison-input-column"><figure class="comparison-tile comparison-tile-input">
+<a aria-label="Open case 002 Content original image" href="fig/compaire/002/content.png" rel="noreferrer" target="_blank">
+<img alt="Case 002: Content" decoding="async" height="270" loading="lazy" src="assets/comparisons/002/content.webp" width="480"/>
+</a>
+<figcaption>Content</figcaption>
+</figure><figure class="comparison-tile comparison-tile-input">
+<a aria-label="Open case 002 Reference original image" href="fig/compaire/002/style.png" rel="noreferrer" target="_blank">
+<img alt="Case 002: Reference" decoding="async" height="270" loading="lazy" src="assets/comparisons/002/style.webp" width="480"/>
+</a>
+<figcaption>Reference</figcaption>
+</figure></div><div aria-label="Tone transfer method results" class="comparison-methods-grid"><figure class="comparison-tile comparison-tile-ours">
+<a aria-label="Open case 002 LaPTone (Ours) original image" href="fig/compaire/002/LaPTone.png" rel="noreferrer" target="_blank">
+<img alt="Case 002: LaPTone (Ours)" decoding="async" height="270" loading="lazy" src="assets/comparisons/002/LaPTone.webp" width="480"/>
+</a>
+<figcaption>LaPTone (Ours)</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 002 CAP-VSTNet original image" href="fig/compaire/002/CAP-VSTNet.png" rel="noreferrer" target="_blank">
+<img alt="Case 002: CAP-VSTNet" decoding="async" height="270" loading="lazy" src="assets/comparisons/002/CAP-VSTNet.webp" width="480"/>
+</a>
+<figcaption>CAP-VSTNet</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 002 PETAL original image" href="fig/compaire/002/PETAL.png" rel="noreferrer" target="_blank">
+<img alt="Case 002: PETAL" decoding="async" height="270" loading="lazy" src="assets/comparisons/002/PETAL.webp" width="480"/>
+</a>
+<figcaption>PETAL</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 002 SALUT original image" href="fig/compaire/002/SALUT.png" rel="noreferrer" target="_blank">
+<img alt="Case 002: SALUT" decoding="async" height="270" loading="lazy" src="assets/comparisons/002/SALUT.webp" width="480"/>
+</a>
+<figcaption>SALUT</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 002 Neural-Preset original image" href="fig/compaire/002/Neural-Preset.png" rel="noreferrer" target="_blank">
+<img alt="Case 002: Neural-Preset" decoding="async" height="270" loading="lazy" src="assets/comparisons/002/Neural-Preset.webp" width="480"/>
+</a>
+<figcaption>Neural-Preset</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 002 AceTone original image" href="fig/compaire/002/AceTone.png" rel="noreferrer" target="_blank">
+<img alt="Case 002: AceTone" decoding="async" height="270" loading="lazy" src="assets/comparisons/002/AceTone.webp" width="480"/>
+</a>
+<figcaption>AceTone</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 002 ColorFM_L original image" href="fig/compaire/002/ColorFM_L.png" rel="noreferrer" target="_blank">
+<img alt="Case 002: ColorFM_L" decoding="async" height="270" loading="lazy" src="assets/comparisons/002/ColorFM_L.webp" width="480"/>
+</a>
+<figcaption>ColorFM_L</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 002 SAGE-Color original image" href="fig/compaire/002/sage_color.png" rel="noreferrer" target="_blank">
+<img alt="Case 002: SAGE-Color" decoding="async" height="270" loading="lazy" src="assets/comparisons/002/sage_color.webp" width="480"/>
+</a>
+<figcaption>SAGE-Color</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 002 ICTone original image" href="fig/compaire/002/ICTone.png" rel="noreferrer" target="_blank">
+<img alt="Case 002: ICTone" decoding="async" height="270" loading="lazy" src="assets/comparisons/002/ICTone.webp" width="480"/>
+</a>
+<figcaption>ICTone</figcaption>
+</figure></div></div>
+</article>
+<article aria-labelledby="comparison-label-003" class="comparison-case" id="comparison-case-003" style="--comparison-ratio:980/659">
+<h4 id="comparison-label-003">Case 003</h4>
+<div class="comparison-grid">
+
+
+
+
+
+
+
+
+
+
+
+<div aria-label="Content and style reference" class="comparison-input-column"><figure class="comparison-tile comparison-tile-input">
+<a aria-label="Open case 003 Content original image" href="fig/compaire/003/content.png" rel="noreferrer" target="_blank">
+<img alt="Case 003: Content" decoding="async" height="323" loading="lazy" src="assets/comparisons/003/content.webp" width="480"/>
+</a>
+<figcaption>Content</figcaption>
+</figure><figure class="comparison-tile comparison-tile-input">
+<a aria-label="Open case 003 Reference original image" href="fig/compaire/003/style.png" rel="noreferrer" target="_blank">
+<img alt="Case 003: Reference" decoding="async" height="320" loading="lazy" src="assets/comparisons/003/style.webp" width="480"/>
+</a>
+<figcaption>Reference</figcaption>
+</figure></div><div aria-label="Tone transfer method results" class="comparison-methods-grid"><figure class="comparison-tile comparison-tile-ours">
+<a aria-label="Open case 003 LaPTone (Ours) original image" href="fig/compaire/003/LaPTone.png" rel="noreferrer" target="_blank">
+<img alt="Case 003: LaPTone (Ours)" decoding="async" height="323" loading="lazy" src="assets/comparisons/003/LaPTone.webp" width="480"/>
+</a>
+<figcaption>LaPTone (Ours)</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 003 CAP-VSTNet original image" href="fig/compaire/003/CAP-VSTNet.png" rel="noreferrer" target="_blank">
+<img alt="Case 003: CAP-VSTNet" decoding="async" height="323" loading="lazy" src="assets/comparisons/003/CAP-VSTNet.webp" width="480"/>
+</a>
+<figcaption>CAP-VSTNet</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 003 PETAL original image" href="fig/compaire/003/PETAL.png" rel="noreferrer" target="_blank">
+<img alt="Case 003: PETAL" decoding="async" height="323" loading="lazy" src="assets/comparisons/003/PETAL.webp" width="480"/>
+</a>
+<figcaption>PETAL</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 003 SALUT original image" href="fig/compaire/003/SALUT.png" rel="noreferrer" target="_blank">
+<img alt="Case 003: SALUT" decoding="async" height="323" loading="lazy" src="assets/comparisons/003/SALUT.webp" width="480"/>
+</a>
+<figcaption>SALUT</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 003 Neural-Preset original image" href="fig/compaire/003/Neural-Preset.png" rel="noreferrer" target="_blank">
+<img alt="Case 003: Neural-Preset" decoding="async" height="323" loading="lazy" src="assets/comparisons/003/Neural-Preset.webp" width="480"/>
+</a>
+<figcaption>Neural-Preset</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 003 AceTone original image" href="fig/compaire/003/AceTone.png" rel="noreferrer" target="_blank">
+<img alt="Case 003: AceTone" decoding="async" height="323" loading="lazy" src="assets/comparisons/003/AceTone.webp" width="480"/>
+</a>
+<figcaption>AceTone</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 003 ColorFM_L original image" href="fig/compaire/003/ColorFM_L.png" rel="noreferrer" target="_blank">
+<img alt="Case 003: ColorFM_L" decoding="async" height="323" loading="lazy" src="assets/comparisons/003/ColorFM_L.webp" width="480"/>
+</a>
+<figcaption>ColorFM_L</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 003 SAGE-Color original image" href="fig/compaire/003/sage_color.png" rel="noreferrer" target="_blank">
+<img alt="Case 003: SAGE-Color" decoding="async" height="323" loading="lazy" src="assets/comparisons/003/sage_color.webp" width="480"/>
+</a>
+<figcaption>SAGE-Color</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 003 ICTone original image" href="fig/compaire/003/ICTone.png" rel="noreferrer" target="_blank">
+<img alt="Case 003: ICTone" decoding="async" height="323" loading="lazy" src="assets/comparisons/003/ICTone.webp" width="480"/>
+</a>
+<figcaption>ICTone</figcaption>
+</figure></div></div>
+</article>
+<article aria-labelledby="comparison-label-004" class="comparison-case" id="comparison-case-004" style="--comparison-ratio:1920/1080">
+<h4 id="comparison-label-004">Case 004</h4>
+<div class="comparison-grid">
+
+
+
+
+
+
+
+
+
+
+
+<div aria-label="Content and style reference" class="comparison-input-column"><figure class="comparison-tile comparison-tile-input">
+<a aria-label="Open case 004 Content original image" href="fig/compaire/004/content.png" rel="noreferrer" target="_blank">
+<img alt="Case 004: Content" decoding="async" height="270" loading="lazy" src="assets/comparisons/004/content.webp" width="480"/>
+</a>
+<figcaption>Content</figcaption>
+</figure><figure class="comparison-tile comparison-tile-input">
+<a aria-label="Open case 004 Reference original image" href="fig/compaire/004/style.png" rel="noreferrer" target="_blank">
+<img alt="Case 004: Reference" decoding="async" height="201" loading="lazy" src="assets/comparisons/004/style.webp" width="480"/>
+</a>
+<figcaption>Reference</figcaption>
+</figure></div><div aria-label="Tone transfer method results" class="comparison-methods-grid"><figure class="comparison-tile comparison-tile-ours">
+<a aria-label="Open case 004 LaPTone (Ours) original image" href="fig/compaire/004/LaPTone.png" rel="noreferrer" target="_blank">
+<img alt="Case 004: LaPTone (Ours)" decoding="async" height="270" loading="lazy" src="assets/comparisons/004/LaPTone.webp" width="480"/>
+</a>
+<figcaption>LaPTone (Ours)</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 004 CAP-VSTNet original image" href="fig/compaire/004/CAP-VSTNet.png" rel="noreferrer" target="_blank">
+<img alt="Case 004: CAP-VSTNet" decoding="async" height="270" loading="lazy" src="assets/comparisons/004/CAP-VSTNet.webp" width="480"/>
+</a>
+<figcaption>CAP-VSTNet</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 004 PETAL original image" href="fig/compaire/004/PETAL.png" rel="noreferrer" target="_blank">
+<img alt="Case 004: PETAL" decoding="async" height="270" loading="lazy" src="assets/comparisons/004/PETAL.webp" width="480"/>
+</a>
+<figcaption>PETAL</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 004 SALUT original image" href="fig/compaire/004/SALUT.png" rel="noreferrer" target="_blank">
+<img alt="Case 004: SALUT" decoding="async" height="270" loading="lazy" src="assets/comparisons/004/SALUT.webp" width="480"/>
+</a>
+<figcaption>SALUT</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 004 Neural-Preset original image" href="fig/compaire/004/Neural-Preset.png" rel="noreferrer" target="_blank">
+<img alt="Case 004: Neural-Preset" decoding="async" height="270" loading="lazy" src="assets/comparisons/004/Neural-Preset.webp" width="480"/>
+</a>
+<figcaption>Neural-Preset</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 004 AceTone original image" href="fig/compaire/004/AceTone.png" rel="noreferrer" target="_blank">
+<img alt="Case 004: AceTone" decoding="async" height="270" loading="lazy" src="assets/comparisons/004/AceTone.webp" width="480"/>
+</a>
+<figcaption>AceTone</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 004 ColorFM_L original image" href="fig/compaire/004/ColorFM_L.png" rel="noreferrer" target="_blank">
+<img alt="Case 004: ColorFM_L" decoding="async" height="270" loading="lazy" src="assets/comparisons/004/ColorFM_L.webp" width="480"/>
+</a>
+<figcaption>ColorFM_L</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 004 SAGE-Color original image" href="fig/compaire/004/sage_color.png" rel="noreferrer" target="_blank">
+<img alt="Case 004: SAGE-Color" decoding="async" height="270" loading="lazy" src="assets/comparisons/004/sage_color.webp" width="480"/>
+</a>
+<figcaption>SAGE-Color</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 004 ICTone original image" href="fig/compaire/004/ICTone.png" rel="noreferrer" target="_blank">
+<img alt="Case 004: ICTone" decoding="async" height="270" loading="lazy" src="assets/comparisons/004/ICTone.webp" width="480"/>
+</a>
+<figcaption>ICTone</figcaption>
+</figure></div></div>
+</article>
+<article aria-labelledby="comparison-label-005" class="comparison-case" id="comparison-case-005" style="--comparison-ratio:1920/1080">
+<h4 id="comparison-label-005">Case 005</h4>
+<div class="comparison-grid">
+
+
+
+
+
+
+
+
+
+
+
+<div aria-label="Content and style reference" class="comparison-input-column"><figure class="comparison-tile comparison-tile-input">
+<a aria-label="Open case 005 Content original image" href="fig/compaire/005/content.png" rel="noreferrer" target="_blank">
+<img alt="Case 005: Content" decoding="async" height="270" loading="lazy" src="assets/comparisons/005/content.webp" width="480"/>
+</a>
+<figcaption>Content</figcaption>
+</figure><figure class="comparison-tile comparison-tile-input">
+<a aria-label="Open case 005 Reference original image" href="fig/compaire/005/style.png" rel="noreferrer" target="_blank">
+<img alt="Case 005: Reference" decoding="async" height="270" loading="lazy" src="assets/comparisons/005/style.webp" width="480"/>
+</a>
+<figcaption>Reference</figcaption>
+</figure></div><div aria-label="Tone transfer method results" class="comparison-methods-grid"><figure class="comparison-tile comparison-tile-ours">
+<a aria-label="Open case 005 LaPTone (Ours) original image" href="fig/compaire/005/LaPTone.png" rel="noreferrer" target="_blank">
+<img alt="Case 005: LaPTone (Ours)" decoding="async" height="270" loading="lazy" src="assets/comparisons/005/LaPTone.webp" width="480"/>
+</a>
+<figcaption>LaPTone (Ours)</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 005 CAP-VSTNet original image" href="fig/compaire/005/CAP-VSTNet.png" rel="noreferrer" target="_blank">
+<img alt="Case 005: CAP-VSTNet" decoding="async" height="270" loading="lazy" src="assets/comparisons/005/CAP-VSTNet.webp" width="480"/>
+</a>
+<figcaption>CAP-VSTNet</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 005 PETAL original image" href="fig/compaire/005/PETAL.png" rel="noreferrer" target="_blank">
+<img alt="Case 005: PETAL" decoding="async" height="270" loading="lazy" src="assets/comparisons/005/PETAL.webp" width="480"/>
+</a>
+<figcaption>PETAL</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 005 SALUT original image" href="fig/compaire/005/SALUT.png" rel="noreferrer" target="_blank">
+<img alt="Case 005: SALUT" decoding="async" height="270" loading="lazy" src="assets/comparisons/005/SALUT.webp" width="480"/>
+</a>
+<figcaption>SALUT</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 005 Neural-Preset original image" href="fig/compaire/005/Neural-Preset.png" rel="noreferrer" target="_blank">
+<img alt="Case 005: Neural-Preset" decoding="async" height="270" loading="lazy" src="assets/comparisons/005/Neural-Preset.webp" width="480"/>
+</a>
+<figcaption>Neural-Preset</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 005 AceTone original image" href="fig/compaire/005/AceTone.png" rel="noreferrer" target="_blank">
+<img alt="Case 005: AceTone" decoding="async" height="270" loading="lazy" src="assets/comparisons/005/AceTone.webp" width="480"/>
+</a>
+<figcaption>AceTone</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 005 ColorFM_L original image" href="fig/compaire/005/ColorFM_L.png" rel="noreferrer" target="_blank">
+<img alt="Case 005: ColorFM_L" decoding="async" height="270" loading="lazy" src="assets/comparisons/005/ColorFM_L.webp" width="480"/>
+</a>
+<figcaption>ColorFM_L</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 005 SAGE-Color original image" href="fig/compaire/005/sage_color.png" rel="noreferrer" target="_blank">
+<img alt="Case 005: SAGE-Color" decoding="async" height="270" loading="lazy" src="assets/comparisons/005/sage_color.webp" width="480"/>
+</a>
+<figcaption>SAGE-Color</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 005 ICTone original image" href="fig/compaire/005/ICTone.png" rel="noreferrer" target="_blank">
+<img alt="Case 005: ICTone" decoding="async" height="270" loading="lazy" src="assets/comparisons/005/ICTone.webp" width="480"/>
+</a>
+<figcaption>ICTone</figcaption>
+</figure></div></div>
+</article>
+<article aria-labelledby="comparison-label-006" class="comparison-case" id="comparison-case-006" style="--comparison-ratio:1022/1536">
+<h4 id="comparison-label-006">Case 006</h4>
+<div class="comparison-grid">
+
+
+
+
+
+
+
+
+
+
+
+<div aria-label="Content and style reference" class="comparison-input-column"><figure class="comparison-tile comparison-tile-input">
+<a aria-label="Open case 006 Content original image" href="fig/compaire/006/content.png" rel="noreferrer" target="_blank">
+<img alt="Case 006: Content" decoding="async" height="480" loading="lazy" src="assets/comparisons/006/content.webp" width="319"/>
+</a>
+<figcaption>Content</figcaption>
+</figure><figure class="comparison-tile comparison-tile-input">
+<a aria-label="Open case 006 Reference original image" href="fig/compaire/006/style.png" rel="noreferrer" target="_blank">
+<img alt="Case 006: Reference" decoding="async" height="480" loading="lazy" src="assets/comparisons/006/style.webp" width="320"/>
+</a>
+<figcaption>Reference</figcaption>
+</figure></div><div aria-label="Tone transfer method results" class="comparison-methods-grid"><figure class="comparison-tile comparison-tile-ours">
+<a aria-label="Open case 006 LaPTone (Ours) original image" href="fig/compaire/006/LaPTone.png" rel="noreferrer" target="_blank">
+<img alt="Case 006: LaPTone (Ours)" decoding="async" height="480" loading="lazy" src="assets/comparisons/006/LaPTone.webp" width="319"/>
+</a>
+<figcaption>LaPTone (Ours)</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 006 CAP-VSTNet original image" href="fig/compaire/006/CAP-VSTNet.png" rel="noreferrer" target="_blank">
+<img alt="Case 006: CAP-VSTNet" decoding="async" height="480" loading="lazy" src="assets/comparisons/006/CAP-VSTNet.webp" width="319"/>
+</a>
+<figcaption>CAP-VSTNet</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 006 PETAL original image" href="fig/compaire/006/PETAL.png" rel="noreferrer" target="_blank">
+<img alt="Case 006: PETAL" decoding="async" height="480" loading="lazy" src="assets/comparisons/006/PETAL.webp" width="319"/>
+</a>
+<figcaption>PETAL</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 006 SALUT original image" href="fig/compaire/006/SALUT.png" rel="noreferrer" target="_blank">
+<img alt="Case 006: SALUT" decoding="async" height="480" loading="lazy" src="assets/comparisons/006/SALUT.webp" width="319"/>
+</a>
+<figcaption>SALUT</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 006 Neural-Preset original image" href="fig/compaire/006/Neural-Preset.png" rel="noreferrer" target="_blank">
+<img alt="Case 006: Neural-Preset" decoding="async" height="480" loading="lazy" src="assets/comparisons/006/Neural-Preset.webp" width="319"/>
+</a>
+<figcaption>Neural-Preset</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 006 AceTone original image" href="fig/compaire/006/AceTone.png" rel="noreferrer" target="_blank">
+<img alt="Case 006: AceTone" decoding="async" height="480" loading="lazy" src="assets/comparisons/006/AceTone.webp" width="319"/>
+</a>
+<figcaption>AceTone</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 006 ColorFM_L original image" href="fig/compaire/006/ColorFM_L.png" rel="noreferrer" target="_blank">
+<img alt="Case 006: ColorFM_L" decoding="async" height="480" loading="lazy" src="assets/comparisons/006/ColorFM_L.webp" width="319"/>
+</a>
+<figcaption>ColorFM_L</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 006 SAGE-Color original image" href="fig/compaire/006/sage_color.png" rel="noreferrer" target="_blank">
+<img alt="Case 006: SAGE-Color" decoding="async" height="480" loading="lazy" src="assets/comparisons/006/sage_color.webp" width="319"/>
+</a>
+<figcaption>SAGE-Color</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 006 ICTone original image" href="fig/compaire/006/ICTone.png" rel="noreferrer" target="_blank">
+<img alt="Case 006: ICTone" decoding="async" height="480" loading="lazy" src="assets/comparisons/006/ICTone.webp" width="319"/>
+</a>
+<figcaption>ICTone</figcaption>
+</figure></div></div>
+</article>
+<article aria-labelledby="comparison-label-007" class="comparison-case" id="comparison-case-007" style="--comparison-ratio:714/1072">
+<h4 id="comparison-label-007">Case 007</h4>
+<div class="comparison-grid">
+
+
+
+
+
+
+
+
+
+
+
+<div aria-label="Content and style reference" class="comparison-input-column"><figure class="comparison-tile comparison-tile-input">
+<a aria-label="Open case 007 Content original image" href="fig/compaire/007/content.png" rel="noreferrer" target="_blank">
+<img alt="Case 007: Content" decoding="async" height="480" loading="lazy" src="assets/comparisons/007/content.webp" width="320"/>
+</a>
+<figcaption>Content</figcaption>
+</figure><figure class="comparison-tile comparison-tile-input">
+<a aria-label="Open case 007 Reference original image" href="fig/compaire/007/style.png" rel="noreferrer" target="_blank">
+<img alt="Case 007: Reference" decoding="async" height="320" loading="lazy" src="assets/comparisons/007/style.webp" width="480"/>
+</a>
+<figcaption>Reference</figcaption>
+</figure></div><div aria-label="Tone transfer method results" class="comparison-methods-grid"><figure class="comparison-tile comparison-tile-ours">
+<a aria-label="Open case 007 LaPTone (Ours) original image" href="fig/compaire/007/LaPTone.png" rel="noreferrer" target="_blank">
+<img alt="Case 007: LaPTone (Ours)" decoding="async" height="480" loading="lazy" src="assets/comparisons/007/LaPTone.webp" width="320"/>
+</a>
+<figcaption>LaPTone (Ours)</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 007 CAP-VSTNet original image" href="fig/compaire/007/CAP-VSTNet.png" rel="noreferrer" target="_blank">
+<img alt="Case 007: CAP-VSTNet" decoding="async" height="480" loading="lazy" src="assets/comparisons/007/CAP-VSTNet.webp" width="320"/>
+</a>
+<figcaption>CAP-VSTNet</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 007 PETAL original image" href="fig/compaire/007/PETAL.png" rel="noreferrer" target="_blank">
+<img alt="Case 007: PETAL" decoding="async" height="480" loading="lazy" src="assets/comparisons/007/PETAL.webp" width="320"/>
+</a>
+<figcaption>PETAL</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 007 SALUT original image" href="fig/compaire/007/SALUT.png" rel="noreferrer" target="_blank">
+<img alt="Case 007: SALUT" decoding="async" height="480" loading="lazy" src="assets/comparisons/007/SALUT.webp" width="320"/>
+</a>
+<figcaption>SALUT</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 007 Neural-Preset original image" href="fig/compaire/007/Neural-Preset.png" rel="noreferrer" target="_blank">
+<img alt="Case 007: Neural-Preset" decoding="async" height="480" loading="lazy" src="assets/comparisons/007/Neural-Preset.webp" width="320"/>
+</a>
+<figcaption>Neural-Preset</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 007 AceTone original image" href="fig/compaire/007/AceTone.png" rel="noreferrer" target="_blank">
+<img alt="Case 007: AceTone" decoding="async" height="480" loading="lazy" src="assets/comparisons/007/AceTone.webp" width="320"/>
+</a>
+<figcaption>AceTone</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 007 ColorFM_L original image" href="fig/compaire/007/ColorFM_L.png" rel="noreferrer" target="_blank">
+<img alt="Case 007: ColorFM_L" decoding="async" height="480" loading="lazy" src="assets/comparisons/007/ColorFM_L.webp" width="320"/>
+</a>
+<figcaption>ColorFM_L</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 007 SAGE-Color original image" href="fig/compaire/007/sage_color.png" rel="noreferrer" target="_blank">
+<img alt="Case 007: SAGE-Color" decoding="async" height="480" loading="lazy" src="assets/comparisons/007/sage_color.webp" width="320"/>
+</a>
+<figcaption>SAGE-Color</figcaption>
+</figure><figure class="comparison-tile">
+<a aria-label="Open case 007 ICTone original image" href="fig/compaire/007/ICTone.png" rel="noreferrer" target="_blank">
+<img alt="Case 007: ICTone" decoding="async" height="480" loading="lazy" src="assets/comparisons/007/ICTone.webp" width="320"/>
+</a>
+<figcaption>ICTone</figcaption>
+</figure></div></div>
+</article>
+</section>
+</div>
+</section>
+<section aria-labelledby="citation-title" class="citation-section section-white" id="citation">
+<div class="paper-shell">
+<div class="section-heading centered citation-heading">
+<h2 id="citation-title">Citation</h2>
+</div>
+<div class="citation-card">
+<textarea aria-label="BibTeX citation" class="bibtex-input" id="bibtex-entry" readonly="" spellcheck="false">@misc{laptone,
   title  = {LaPTone: Think in Latent, Paint in Pixels for Decoupled Tone Transfer},
   author = {Wu, Xue and Xie, Xinlin and Deng, wei and Zhou, Daiguo},
   journal = {arXiv preprint arXiv:xxxxxx},
   year    = {2026}
 }</textarea>
-            <button class="copy-bibtex" type="button" data-copy-bibtex aria-describedby="copy-status">Copy BibTeX</button>
-          </div>
-          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
-        </div>
-      </section>
-
-    </main>
-
-    <footer class="site-footer">
-      <div class="paper-shell"><p><strong>LaPTone</strong> - MiLM Plus, Xiaomi Inc.</p></div>
-    </footer>
-
-    <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top"><span aria-hidden="true">↑</span></button>
-  </body>
+<button aria-describedby="copy-status" class="copy-bibtex" data-copy-bibtex="" type="button">Copy BibTeX</button>
+</div>
+<p aria-live="polite" class="copy-status" id="copy-status" role="status"></p>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="paper-shell"><p><strong>LaPTone</strong> - MiLM Plus, Xiaomi Inc.</p></div>
+</footer>
+<button aria-label="Back to top" class="back-to-top" data-back-to-top="" type="button"><span aria-hidden="true">↑</span></button>
+</body>
 </html>

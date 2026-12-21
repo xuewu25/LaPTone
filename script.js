@@ -10,6 +10,56 @@ document.querySelectorAll("[data-compare]").forEach((frame) => {
   updateComparison();
 });
 
+document.querySelectorAll("[data-showcase]").forEach((showcase) => {
+  const scenes = [...showcase.querySelectorAll("[data-showcase-panel]")];
+  if (!scenes.length) return;
+  const primaryScene = scenes[0];
+  const cases = scenes.flatMap((scene) => [...scene.querySelectorAll(":scope > .showcase-case")]);
+  scenes.forEach((scene) => scene.querySelector(":scope > h3")?.remove());
+  scenes.slice(1).forEach((scene) => scene.remove());
+
+  const landscapes = [];
+  const portraits = [];
+
+  cases.forEach((panel) => {
+    const image = panel.querySelector(".showcase-content-layer img");
+    if (!image) return;
+    const orientation = Number(image.getAttribute("height")) > Number(image.getAttribute("width")) ? "portrait" : "landscape";
+    panel.dataset.orientation = orientation;
+    (orientation === "portrait" ? portraits : landscapes).push(panel);
+  });
+
+  const createRow = (layout) => {
+    const row = document.createElement("div");
+    row.className = `showcase-orientation-group showcase-orientation-${layout}`;
+    row.dataset.layout = layout;
+    primaryScene.append(row);
+    return row;
+  };
+
+  while (landscapes.length >= 2 && portraits.length >= 2) {
+    const row = createRow("mixed");
+    row.append(landscapes.shift(), landscapes.shift(), portraits.shift(), portraits.shift());
+  }
+
+  if (landscapes.length === 1 && portraits.length >= 3) {
+    const row = createRow("mixed-last");
+    row.append(landscapes.shift(), portraits.shift(), portraits.shift(), portraits.shift());
+  }
+
+  while (landscapes.length) {
+    const row = createRow("landscape");
+    row.append(...landscapes.splice(0, 2));
+  }
+
+  while (portraits.length) {
+    const row = createRow("portrait");
+    row.append(...portraits.splice(0, 4));
+  }
+
+  showcase.classList.add("is-enhanced");
+});
+
 const navLinks = [...document.querySelectorAll(".topbar nav a")];
 const sections = navLinks.map((link) => document.querySelector(link.getAttribute("href"))).filter(Boolean);
 if ("IntersectionObserver" in window && sections.length) {
