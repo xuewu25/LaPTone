@@ -10,6 +10,13 @@ document.querySelectorAll("[data-compare]").forEach((frame) => {
   updateComparison();
 });
 
+document.querySelectorAll(".showcase-reference-cue, .comparison-tile-input:nth-child(2)").forEach((reference) => {
+  const image = reference.querySelector("img");
+  if (!image) return;
+  const orientation = Number(image.getAttribute("height")) > Number(image.getAttribute("width")) ? "portrait" : "landscape";
+  reference.dataset.referenceOrientation = orientation;
+});
+
 document.querySelectorAll("[data-showcase]").forEach((showcase) => {
   const scenes = [...showcase.querySelectorAll("[data-showcase-panel]")];
   if (!scenes.length) return;
